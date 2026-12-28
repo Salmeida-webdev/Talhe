@@ -1,0 +1,10 @@
+name = "talhe-inteligencia-api"
+main = "api/worker.js"
+compatibility_date = "2026-12-28"
+[vars]
+ALLOWED_ORIGIN = "https://talhelmx.netlify.app"
+ALLOWED_ORIGINS = "https://talhelmx.netlify.app,https://talhe-inteligencia.boundlessanchovy32.chatgpt.site"
+[[d1_databases]]
+binding = "DB"
+database_name = "talhe-prod"
+database_id = "d93167d0-97ea-414a-9289-979317e984b4"

@@ -1,0 +1,16 @@
+{
+  "name": "talhe",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node tests/integration.mjs && node tests/ui.mjs",
+    "build:worker": "node --check api/worker.js"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "vite": "^6.4.6"
+  }
+}

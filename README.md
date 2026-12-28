@@ -6,7 +6,7 @@ Plataforma demonstrativa de inteligência comercial e previsão de demanda.
 
 A interface estática responsiva é compilada com Vite e publicada no Netlify. A API roda em Cloudflare Workers e os dados ficam no Cloudflare D1. As consultas e alterações são delimitadas por empresa. O perfil regional é limitado à filial autorizada. O cache de leitura expira em 30 segundos e não há carga automática de dados sintéticos.
 
-Os perfis são demonstrativos. Os logins e a senha são preenchidos ao selecionar um perfil. Não utilize dados reais ou credenciais de produção nesta demonstração.
+Os perfis são demonstrativos. O login e a credencial temporária de demonstração são preenchidos ao selecionar um perfil. A credencial expira em cinco minutos e não concede acesso a dados reais. Não utilize dados reais ou credenciais de produção nesta demonstração.
 
 ## Desenvolvimento
 
